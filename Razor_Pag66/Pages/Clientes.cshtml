@@ -1,0 +1,31 @@
+﻿@page
+@model Razor_Pag66.Pages.ClientesModel
+@{
+}
+
+<nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a>Inicio</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Clientes</li>
+    </ol>
+</nav>
+
+<div class="alert alert-primary" role="alert">
+    <h1>Clientes</h1>
+</div>
+
+@foreach (var cliente in Model.ListaClientes)
+{
+    <table border="1" style="margin-bottom: 20px; width: 100%; max-width: 400px; text-align: left; border-collapse: collapse;">
+        <thead>
+            <tr style="background-color: #f2f2f2;">
+                <th style="padding: 8px;">Nombre del cliente</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td style="padding: 8px;">@cliente</td>
+            </tr>
+        </tbody>
+    </table>
+}
